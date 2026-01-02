@@ -1,0 +1,24 @@
+
+<nav class="navbar navbar-dark bg-info px-3">
+  <span class="navbar-brand">Task Dashboard</span>
+  <button class="btn btn-primary btn-outline-light btn-sm" (click)="logout()">
+    Logout
+  </button>
+</nav>
+
+<div class="d-flex vh-100">
+  <div class="bg-warning border-end p-3" style="width: 200px;">
+    <ul class="nav flex-column">
+      <li class="nav-item">
+        <a routerLink="profile" class="nav-link" routerLink="profile">Profile</a>
+      </li>
+      <li class="nav-item">
+        <a routerLink="tasks" class="nav-link" routerLink="task">Tasks</a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="p-4 flex-fill">
+    <router-outlet></router-outlet>
+  </div>
+</div>
